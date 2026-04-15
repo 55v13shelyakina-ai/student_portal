@@ -6,7 +6,7 @@ def main():
 
 
 def login(username):
-    print(f"User {username} logged in.")
+    print(f"MASTER: User {username} successfully authenticated.")
 
 
 if __name__ == "__main__":
