@@ -6,7 +6,11 @@ def main():
 
 
 def login(username):
-    print(f"User {username} logged in.")
+    print(f"Welcome {username}! You are now logged in.")
+
+
+def logout(username):
+    print(f"User {username} logged out.")
 
 
 if __name__ == "__main__":
